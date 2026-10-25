@@ -47,7 +47,7 @@ The engine has been run on actual hardware. Measured on a **PSP Street E1000** (
 | Free RAM in 64 MB mode / 32 MB mode | 51.9 MB / 23.8 MB |
 
 > [!NOTE]
-> No screenshots or photos are shipped: every frame the game draws is built from the owner's game data, and this repo does not redistribute any of it. Build it, cook your own copy, and see it on your own PSP.
+> The only game image in this repo is the cover: one frame the engine rendered from the author's own copy. No game data is shipped. Build it, cook your own copy, and see it on your own PSP.
 
 ## Why
 
